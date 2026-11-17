@@ -1,0 +1,20 @@
+{
+ "fuente": "StatsBomb Open Data, Premier League 2015/16",
+ "semilla": 2016,
+ "corte_jornada": 28,
+ "tiros_totales": 9908,
+ "penales_excluidos": 91,
+ "tiros_modelo": 9817,
+ "goles_modelo": 914,
+ "tiros_entrenamiento": 7170,
+ "tiros_prueba": 2647,
+ "goles_prueba": 263,
+ "partidos": 380,
+ "con_cuadro_congelado": 1.0,
+ "versiones": {
+  "python": "3.13.18",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5"
+ }
+}

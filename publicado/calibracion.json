@@ -1,0 +1,86 @@
+{
+ "gradient_boosting": [
+  {
+   "predicho": 0.0106,
+   "observado": 0.0242,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0211,
+   "observado": 0.0393,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0311,
+   "observado": 0.0393,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0427,
+   "observado": 0.0393,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0586,
+   "observado": 0.0697,
+   "tiros": 330
+  },
+  {
+   "predicho": 0.0816,
+   "observado": 0.0876,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.1327,
+   "observado": 0.1631,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.3389,
+   "observado": 0.3323,
+   "tiros": 331
+  }
+ ],
+ "statsbomb": [
+  {
+   "predicho": 0.0128,
+   "observado": 0.0272,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0252,
+   "observado": 0.0121,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.035,
+   "observado": 0.0151,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0463,
+   "observado": 0.0574,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.0611,
+   "observado": 0.0939,
+   "tiros": 330
+  },
+  {
+   "predicho": 0.084,
+   "observado": 0.0906,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.1288,
+   "observado": 0.145,
+   "tiros": 331
+  },
+  {
+   "predicho": 0.3369,
+   "observado": 0.3535,
+   "tiros": 331
+  }
+ ]
+}

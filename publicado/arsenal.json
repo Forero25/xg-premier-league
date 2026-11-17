@@ -1,0 +1,62 @@
+[
+ {
+  "jugador": "Olivier Giroud",
+  "goles": 15,
+  "xg": 14.14,
+  "tiros": 102
+ },
+ {
+  "jugador": "Alexis Alejandro Sánchez Sánchez",
+  "goles": 13,
+  "xg": 11.93,
+  "tiros": 111
+ },
+ {
+  "jugador": "Aaron Ramsey",
+  "goles": 5,
+  "xg": 7.37,
+  "tiros": 67
+ },
+ {
+  "jugador": "Theo Walcott",
+  "goles": 5,
+  "xg": 7.11,
+  "tiros": 46
+ },
+ {
+  "jugador": "Mesut Özil",
+  "goles": 6,
+  "xg": 7.03,
+  "tiros": 49
+ },
+ {
+  "jugador": "Daniel Nii Tackie Mensah Welbeck",
+  "goles": 4,
+  "xg": 3.42,
+  "tiros": 20
+ },
+ {
+  "jugador": "Laurent Koscielny",
+  "goles": 4,
+  "xg": 3.04,
+  "tiros": 20
+ },
+ {
+  "jugador": "Alex Iwobi",
+  "goles": 2,
+  "xg": 2.28,
+  "tiros": 15
+ },
+ {
+  "jugador": "Joel Nathaniel Campbell Samuels",
+  "goles": 3,
+  "xg": 1.97,
+  "tiros": 20
+ },
+ {
+  "jugador": "Alex Oxlade-Chamberlain",
+  "goles": 1,
+  "xg": 1.75,
+  "tiros": 23
+ }
+]

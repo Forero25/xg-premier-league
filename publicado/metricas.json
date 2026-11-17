@@ -1,0 +1,52 @@
+{
+ "prueba": {
+  "tasa_base": {
+   "log_loss": 0.3241,
+   "brier": 0.0896,
+   "auc": 0.5
+  },
+  "logistica": {
+   "log_loss": 0.2879,
+   "brier": 0.0827,
+   "auc": 0.7535
+  },
+  "gradient_boosting": {
+   "log_loss": 0.2785,
+   "brier": 0.0786,
+   "auc": 0.7671
+  },
+  "statsbomb": {
+   "log_loss": 0.2676,
+   "brier": 0.0759,
+   "auc": 0.7924
+  }
+ },
+ "comparaciones": {
+  "gradient_boosting_menos_logistica": {
+   "diferencia": -0.0094105221876273,
+   "ic95": [
+    -0.017637613639458972,
+    -0.00045944525410758914
+   ]
+  },
+  "gradient_boosting_menos_statsbomb": {
+   "diferencia": 0.010905254594998923,
+   "ic95": [
+    0.004620143236190198,
+    0.01716890579613051
+   ]
+  }
+ },
+ "fuera_de_muestra_temporada": {
+  "gradient_boosting": {
+   "log_loss": 0.2638,
+   "brier": 0.0736,
+   "auc": 0.7704
+  },
+  "statsbomb": {
+   "log_loss": 0.2529,
+   "brier": 0.0705,
+   "auc": 0.7954
+  }
+ }
+}

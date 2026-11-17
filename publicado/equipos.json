@@ -1,0 +1,182 @@
+[
+ {
+  "equipo": "West Ham United",
+  "goles": 60,
+  "xg": 50.61,
+  "tiros": 555,
+  "goles_contra": 43,
+  "xg_contra": 46.25,
+  "dif": 9.39
+ },
+ {
+  "equipo": "Manchester City",
+  "goles": 66,
+  "xg": 59.99,
+  "tiros": 606,
+  "goles_contra": 38,
+  "xg_contra": 35.77,
+  "dif": 6.01
+ },
+ {
+  "equipo": "Tottenham Hotspur",
+  "goles": 63,
+  "xg": 57.7,
+  "tiros": 651,
+  "goles_contra": 30,
+  "xg_contra": 35.55,
+  "dif": 5.3
+ },
+ {
+  "equipo": "Liverpool",
+  "goles": 60,
+  "xg": 55.32,
+  "tiros": 633,
+  "goles_contra": 47,
+  "xg_contra": 35.27,
+  "dif": 4.68
+ },
+ {
+  "equipo": "AFC Bournemouth",
+  "goles": 40,
+  "xg": 36.27,
+  "tiros": 474,
+  "goles_contra": 63,
+  "xg_contra": 43.33,
+  "dif": 3.73
+ },
+ {
+  "equipo": "Sunderland",
+  "goles": 41,
+  "xg": 37.64,
+  "tiros": 448,
+  "goles_contra": 54,
+  "xg_contra": 53.25,
+  "dif": 3.36
+ },
+ {
+  "equipo": "Manchester United",
+  "goles": 43,
+  "xg": 39.71,
+  "tiros": 428,
+  "goles_contra": 31,
+  "xg_contra": 37.34,
+  "dif": 3.29
+ },
+ {
+  "equipo": "Everton",
+  "goles": 52,
+  "xg": 48.83,
+  "tiros": 493,
+  "goles_contra": 49,
+  "xg_contra": 53.56,
+  "dif": 3.17
+ },
+ {
+  "equipo": "Southampton",
+  "goles": 54,
+  "xg": 52.91,
+  "tiros": 523,
+  "goles_contra": 40,
+  "xg_contra": 38.14,
+  "dif": 1.09
+ },
+ {
+  "equipo": "Newcastle United",
+  "goles": 40,
+  "xg": 39.4,
+  "tiros": 401,
+  "goles_contra": 59,
+  "xg_contra": 50.27,
+  "dif": 0.6
+ },
+ {
+  "equipo": "Leicester City",
+  "goles": 57,
+  "xg": 56.58,
+  "tiros": 512,
+  "goles_contra": 32,
+  "xg_contra": 44.58,
+  "dif": 0.42
+ },
+ {
+  "equipo": "Chelsea",
+  "goles": 51,
+  "xg": 51.43,
+  "tiros": 530,
+  "goles_contra": 48,
+  "xg_contra": 48.42,
+  "dif": -0.43
+ },
+ {
+  "equipo": "Swansea City",
+  "goles": 36,
+  "xg": 36.79,
+  "tiros": 443,
+  "goles_contra": 45,
+  "xg_contra": 50.57,
+  "dif": -0.79
+ },
+ {
+  "equipo": "Stoke City",
+  "goles": 35,
+  "xg": 38.29,
+  "tiros": 420,
+  "goles_contra": 50,
+  "xg_contra": 48.97,
+  "dif": -3.29
+ },
+ {
+  "equipo": "Norwich City",
+  "goles": 37,
+  "xg": 40.57,
+  "tiros": 423,
+  "goles_contra": 57,
+  "xg_contra": 51.84,
+  "dif": -3.57
+ },
+ {
+  "equipo": "West Bromwich Albion",
+  "goles": 31,
+  "xg": 35.01,
+  "tiros": 391,
+  "goles_contra": 40,
+  "xg_contra": 44.45,
+  "dif": -4.01
+ },
+ {
+  "equipo": "Aston Villa",
+  "goles": 23,
+  "xg": 28.13,
+  "tiros": 390,
+  "goles_contra": 69,
+  "xg_contra": 57.41,
+  "dif": -5.13
+ },
+ {
+  "equipo": "Crystal Palace",
+  "goles": 34,
+  "xg": 40.29,
+  "tiros": 472,
+  "goles_contra": 43,
+  "xg_contra": 50.48,
+  "dif": -6.29
+ },
+ {
+  "equipo": "Arsenal",
+  "goles": 61,
+  "xg": 68.6,
+  "tiros": 581,
+  "goles_contra": 32,
+  "xg_contra": 34.19,
+  "dif": -7.6
+ },
+ {
+  "equipo": "Watford",
+  "goles": 30,
+  "xg": 38.38,
+  "tiros": 443,
+  "goles_contra": 44,
+  "xg_contra": 52.79,
+  "dif": -8.38
+ }
+]

@@ -1,0 +1,20 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+jobs:
+  reproducir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version-file: .python-version }
+      - run: pip install uv==0.11.32 && uv sync --frozen
+      - run: uv run pytest -q
+      - name: Descargar los datos de StatsBomb
+        run: uv run python -m src.descargar
+      - name: Reconstruir tiros y modelo
+        run: uv run python -m src.tiros && uv run python -m src.modelo > /dev/null
+      - name: Los resultados publicados deben reproducirse
+        run: git diff --exit-code --stat publicado/
