@@ -1,0 +1,503 @@
+{
+ "importancia_por_grupos": [
+  {
+   "grupo": "geometria",
+   "aumento_log_loss": 0.10783,
+   "min": 0.09665,
+   "max": 0.11886
+  },
+  {
+   "grupo": "rivales_y_arquero",
+   "aumento_log_loss": 0.02265,
+   "min": 0.01814,
+   "max": 0.02842
+  },
+  {
+   "grupo": "cuerpo_y_tecnica",
+   "aumento_log_loss": 0.00849,
+   "min": 0.00526,
+   "max": 0.01225
+  },
+  {
+   "grupo": "contexto_de_la_jugada",
+   "aumento_log_loss": 0.00142,
+   "min": -0.00095,
+   "max": 0.00301
+  }
+ ],
+ "curva_distancia": [
+  {
+   "desde_m": 0,
+   "hasta_m": 6,
+   "tiros": 109,
+   "observado": 0.2752,
+   "gradient_boosting": 0.3011,
+   "statsbomb": 0.3279
+  },
+  {
+   "desde_m": 6,
+   "hasta_m": 9,
+   "tiros": 298,
+   "observado": 0.1946,
+   "gradient_boosting": 0.1704,
+   "statsbomb": 0.1716
+  },
+  {
+   "desde_m": 9,
+   "hasta_m": 12,
+   "tiros": 352,
+   "observado": 0.1449,
+   "gradient_boosting": 0.1407,
+   "statsbomb": 0.1332
+  },
+  {
+   "desde_m": 12,
+   "hasta_m": 15,
+   "tiros": 323,
+   "observado": 0.1331,
+   "gradient_boosting": 0.1118,
+   "statsbomb": 0.11
+  },
+  {
+   "desde_m": 15,
+   "hasta_m": 20,
+   "tiros": 559,
+   "observado": 0.0966,
+   "gradient_boosting": 0.067,
+   "statsbomb": 0.0749
+  },
+  {
+   "desde_m": 20,
+   "hasta_m": 25,
+   "tiros": 579,
+   "observado": 0.0328,
+   "gradient_boosting": 0.0361,
+   "statsbomb": 0.0369
+  },
+  {
+   "desde_m": 25,
+   "hasta_m": 30,
+   "tiros": 335,
+   "observado": 0.0209,
+   "gradient_boosting": 0.0236,
+   "statsbomb": 0.0243
+  },
+  {
+   "desde_m": 30,
+   "hasta_m": 60,
+   "tiros": 92,
+   "observado": 0.0109,
+   "gradient_boosting": 0.0212,
+   "statsbomb": 0.0109
+  }
+ ],
+ "suerte_o_definicion": {
+  "simulaciones": 20000,
+  "min_tiros_jugador": 30,
+  "equipos": [
+   {
+    "nombre": "Watford",
+    "tiros": 443,
+    "goles": 30,
+    "xg": 38.38,
+    "dif": -8.38,
+    "rango90": [
+     30,
+     48
+    ],
+    "p_una_cola": 0.0726
+   },
+   {
+    "nombre": "Arsenal",
+    "tiros": 581,
+    "goles": 61,
+    "xg": 68.6,
+    "dif": -7.6,
+    "rango90": [
+     57,
+     81
+    ],
+    "p_una_cola": 0.1534
+   },
+   {
+    "nombre": "Crystal Palace",
+    "tiros": 472,
+    "goles": 34,
+    "xg": 40.29,
+    "dif": -6.29,
+    "rango90": [
+     31,
+     50
+    ],
+    "p_una_cola": 0.1469
+   },
+   {
+    "nombre": "Aston Villa",
+    "tiros": 390,
+    "goles": 23,
+    "xg": 28.13,
+    "dif": -5.13,
+    "rango90": [
+     21,
+     36
+    ],
+    "p_una_cola": 0.1653
+   },
+   {
+    "nombre": "West Bromwich Albion",
+    "tiros": 391,
+    "goles": 31,
+    "xg": 35.01,
+    "dif": -4.01,
+    "rango90": [
+     27,
+     44
+    ],
+    "p_una_cola": 0.2568
+   },
+   {
+    "nombre": "Norwich City",
+    "tiros": 423,
+    "goles": 37,
+    "xg": 40.57,
+    "dif": -3.57,
+    "rango90": [
+     32,
+     50
+    ],
+    "p_una_cola": 0.2964
+   },
+   {
+    "nombre": "Stoke City",
+    "tiros": 420,
+    "goles": 35,
+    "xg": 38.29,
+    "dif": -3.29,
+    "rango90": [
+     30,
+     47
+    ],
+    "p_una_cola": 0.3084
+   },
+   {
+    "nombre": "Swansea City",
+    "tiros": 443,
+    "goles": 36,
+    "xg": 36.79,
+    "dif": -0.79,
+    "rango90": [
+     28,
+     46
+    ],
+    "p_una_cola": 0.4827
+   },
+   {
+    "nombre": "Chelsea",
+    "tiros": 530,
+    "goles": 51,
+    "xg": 51.43,
+    "dif": -0.43,
+    "rango90": [
+     41,
+     62
+    ],
+    "p_una_cola": 0.51
+   },
+   {
+    "nombre": "Leicester City",
+    "tiros": 512,
+    "goles": 57,
+    "xg": 56.58,
+    "dif": 0.42,
+    "rango90": [
+     46,
+     67
+    ],
+    "p_una_cola": 0.4991
+   },
+   {
+    "nombre": "Newcastle United",
+    "tiros": 401,
+    "goles": 40,
+    "xg": 39.4,
+    "dif": 0.6,
+    "rango90": [
+     31,
+     49
+    ],
+    "p_una_cola": 0.4875
+   },
+   {
+    "nombre": "Southampton",
+    "tiros": 523,
+    "goles": 54,
+    "xg": 52.91,
+    "dif": 1.09,
+    "rango90": [
+     43,
+     64
+    ],
+    "p_una_cola": 0.4532
+   },
+   {
+    "nombre": "Everton",
+    "tiros": 493,
+    "goles": 52,
+    "xg": 48.83,
+    "dif": 3.17,
+    "rango90": [
+     39,
+     59
+    ],
+    "p_una_cola": 0.3215
+   },
+   {
+    "nombre": "Manchester United",
+    "tiros": 428,
+    "goles": 43,
+    "xg": 39.71,
+    "dif": 3.29,
+    "rango90": [
+     31,
+     49
+    ],
+    "p_una_cola": 0.2996
+   },
+   {
+    "nombre": "Sunderland",
+    "tiros": 448,
+    "goles": 41,
+    "xg": 37.64,
+    "dif": 3.36,
+    "rango90": [
+     29,
+     47
+    ],
+    "p_una_cola": 0.2948
+   },
+   {
+    "nombre": "AFC Bournemouth",
+    "tiros": 474,
+    "goles": 40,
+    "xg": 36.27,
+    "dif": 3.73,
+    "rango90": [
+     28,
+     45
+    ],
+    "p_una_cola": 0.2743
+   },
+   {
+    "nombre": "Liverpool",
+    "tiros": 633,
+    "goles": 60,
+    "xg": 55.32,
+    "dif": 4.68,
+    "rango90": [
+     45,
+     66
+    ],
+    "p_una_cola": 0.2544
+   },
+   {
+    "nombre": "Tottenham Hotspur",
+    "tiros": 651,
+    "goles": 63,
+    "xg": 57.7,
+    "dif": 5.3,
+    "rango90": [
+     47,
+     69
+    ],
+    "p_una_cola": 0.2398
+   },
+   {
+    "nombre": "Manchester City",
+    "tiros": 606,
+    "goles": 66,
+    "xg": 59.99,
+    "dif": 6.01,
+    "rango90": [
+     49,
+     71
+    ],
+    "p_una_cola": 0.1977
+   },
+   {
+    "nombre": "West Ham United",
+    "tiros": 555,
+    "goles": 60,
+    "xg": 50.61,
+    "dif": 9.39,
+    "rango90": [
+     40,
+     61
+    ],
+    "p_una_cola": 0.079
+   }
+  ],
+  "equipos_fuera_del_rango90": 0,
+  "jugadores_evaluados": 115,
+  "jugadores_fuera_del_rango90": 6,
+  "jugadores_extremos": [
+   {
+    "nombre": "Jesús Navas González",
+    "tiros": 31,
+    "goles": 0,
+    "xg": 2.9,
+    "dif": -2.9,
+    "rango90": [
+     1,
+     5
+    ],
+    "p_una_cola": 0.012
+   },
+   {
+    "nombre": "Cameron Jerome",
+    "tiros": 49,
+    "goles": 3,
+    "xg": 8.1,
+    "dif": -5.1,
+    "rango90": [
+     5,
+     12
+    ],
+    "p_una_cola": 0.0135
+   },
+   {
+    "nombre": "Anthony Martial",
+    "tiros": 57,
+    "goles": 11,
+    "xg": 6.21,
+    "dif": 4.79,
+    "rango90": [
+     3,
+     10
+    ],
+    "p_una_cola": 0.032
+   },
+   {
+    "nombre": "Riyad Mahrez",
+    "tiros": 81,
+    "goles": 13,
+    "xg": 7.73,
+    "dif": 5.27,
+    "rango90": [
+     4,
+     12
+    ],
+    "p_una_cola": 0.0333
+   },
+   {
+    "nombre": "Dimitri Payet",
+    "tiros": 69,
+    "goles": 9,
+    "xg": 4.7,
+    "dif": 4.3,
+    "rango90": [
+     2,
+     8
+    ],
+    "p_una_cola": 0.0353
+   },
+   {
+    "nombre": "Nathan Redmond",
+    "tiros": 53,
+    "goles": 6,
+    "xg": 2.6,
+    "dif": 3.4,
+    "rango90": [
+     0,
+     5
+    ],
+    "p_una_cola": 0.0396
+   },
+   {
+    "nombre": "Mark Noble",
+    "tiros": 31,
+    "goles": 4,
+    "xg": 1.48,
+    "dif": 2.52,
+    "rango90": [
+     0,
+     4
+    ],
+    "p_una_cola": 0.0548
+   },
+   {
+    "nombre": "Sergio Leonel Agüero del Castillo",
+    "tiros": 113,
+    "goles": 20,
+    "xg": 14.33,
+    "dif": 5.67,
+    "rango90": [
+     9,
+     20
+    ],
+    "p_una_cola": 0.0591
+   }
+  ],
+  "arsenal_jugadores": [
+   {
+    "nombre": "Olivier Giroud",
+    "tiros": 102,
+    "goles": 15,
+    "xg": 14.14,
+    "dif": 0.86,
+    "rango90": [
+     9,
+     20
+    ],
+    "p_una_cola": 0.4516
+   },
+   {
+    "nombre": "Alexis Alejandro Sánchez Sánchez",
+    "tiros": 111,
+    "goles": 13,
+    "xg": 11.93,
+    "dif": 1.07,
+    "rango90": [
+     7,
+     17
+    ],
+    "p_una_cola": 0.4172
+   },
+   {
+    "nombre": "Aaron Ramsey",
+    "tiros": 67,
+    "goles": 5,
+    "xg": 7.37,
+    "dif": -2.37,
+    "rango90": [
+     4,
+     11
+    ],
+    "p_una_cola": 0.2122
+   },
+   {
+    "nombre": "Theo Walcott",
+    "tiros": 46,
+    "goles": 5,
+    "xg": 7.11,
+    "dif": -2.11,
+    "rango90": [
+     4,
+     11
+    ],
+    "p_una_cola": 0.2468
+   },
+   {
+    "nombre": "Mesut Özil",
+    "tiros": 49,
+    "goles": 6,
+    "xg": 7.03,
+    "dif": -1.03,
+    "rango90": [
+     4,
+     11
+    ],
+    "p_una_cola": 0.4218
+   }
+  ]
+ }
+}

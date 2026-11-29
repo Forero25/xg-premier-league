@@ -20,6 +20,8 @@ from sklearn.model_selection import GroupKFold
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+from src import analisis
+
 SEMILLA = 2016
 CORTE = 28
 NUM = ["distancia", "angulo", "defensores_en_cono", "rival_mas_cercano", "arquero_dist_arco"]
@@ -103,6 +105,13 @@ def main() -> None:
     arsenal = (df[df.equipo == "Arsenal"].groupby("jugador").agg(goles=("gol", "sum"), xg=("xg", "sum"), tiros=("gol", "size"))
                .reset_index().sort_values("xg", ascending=False).head(10))
 
+    extra = {
+        "importancia_por_grupos": analisis.importancia_por_grupos(m_gbm, X[te], y[te], SEMILLA),
+        "curva_distancia": analisis.curva_distancia(df.distancia.to_numpy()[te], y[te],
+                                                    {"gradient_boosting": pred["gradient_boosting"], "statsbomb": pred["statsbomb"]}),
+        "suerte_o_definicion": analisis.suerte_o_definicion(df, SEMILLA),
+    }
+
     red = lambda t: json.loads(t.round(2).to_json(orient="records", force_ascii=False))
     SALIDA.mkdir(exist_ok=True)
     escribir = lambda n, d: (SALIDA / n).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -111,6 +120,7 @@ def main() -> None:
                                                               "statsbomb": {k: round(float(v), 4) for k, v in metricas(y, df.xg_statsbomb).items()}}})
     escribir("calibracion.json", {"gradient_boosting": calibracion(y[te], pred["gradient_boosting"]), "statsbomb": calibracion(y[te], pred["statsbomb"])})
     escribir("equipos.json", red(equipos))
+    escribir("analisis.json", extra)
     escribir("arsenal.json", red(arsenal))
     escribir("metadata.json", {
         "fuente": "StatsBomb Open Data, Premier League 2015/16", "semilla": SEMILLA, "corte_jornada": CORTE,
@@ -120,6 +130,7 @@ def main() -> None:
         "versiones": {"python": platform.python_version(), "scikit-learn": sklearn.__version__, "pandas": pd.__version__, "numpy": np.__version__},
     })
     print(json.dumps({"prueba": prueba, "comparaciones": comparaciones}, indent=1))
+    print(json.dumps(extra, indent=1, ensure_ascii=False))
     print(equipos.round(1).to_string(index=False))
     print(arsenal.round(1).to_string(index=False))
 

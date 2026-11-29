@@ -14,6 +14,12 @@ Un modelo de goles esperados (xG) construido con una sola temporada de datos abi
 - Incertidumbre: remuestreo por partido (2.000 repeticiones) sobre la diferencia de log loss.
 - Para las tablas por equipo y jugador, cada partido lo predice un modelo que no lo vio (validación cruzada en 5 grupos de partidos).
 
+## Análisis adicionales (`src/analisis.py`, en `publicado/analisis.json`)
+
+- **Qué pesa:** en el conjunto de prueba se baraja un grupo de variables a la vez y se mide cuánto empeora el log loss.
+- **Distancia:** xG medio de cada modelo y tasa de gol observada por tramos de distancia, en metros.
+- **Suerte o definición:** si cada tiro fuera gol con la probabilidad del modelo, se simula 20.000 veces cuántos goles haría cada equipo y cada jugador con al menos 30 tiros, y se cuenta cuántos quedan fuera del rango del 90 %. Si el azar lo explicara todo, quedaría fuera cerca de uno de cada diez.
+
 ## Variables
 
 Todas se conocen en el instante del remate: distancia y ángulo al arco, parte del cuerpo, técnica, tipo de jugada, si fue de primera, bajo presión o mano a mano, y la posición de rivales y arquero en el cuadro congelado (defensores dentro del cono de tiro, rival más cercano, distancia del arquero al arco). Quedan fuera el destino del balón y cualquier dato posterior.
