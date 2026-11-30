@@ -14,6 +14,11 @@ Un modelo de goles esperados (xG) construido con una sola temporada de datos abi
 - Incertidumbre: remuestreo por partido (2.000 repeticiones) sobre la diferencia de log loss.
 - Para las tablas por equipo y jugador, cada partido lo predice un modelo que no lo vio (validación cruzada en 5 grupos de partidos).
 
+
+## Datos y atribución
+
+Datos de [StatsBomb Open Data](https://github.com/statsbomb/open-data) (Premier League 2015/16), usados según su [acuerdo de uso](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf), que pide citar a StatsBomb como fuente. Gracias a StatsBomb por publicarlos. Este repositorio no redistribuye los datos: `src/descargar.py` los baja de su repositorio, y aquí solo se publican resultados agregados (por equipo, jugador y tramo).
+
 ## Análisis adicionales (`src/analisis.py`, en `publicado/analisis.json`)
 
 - **Qué pesa:** en el conjunto de prueba se baraja un grupo de variables a la vez y se mide cuánto empeora el log loss.
