@@ -72,3 +72,16 @@ def test_preparar_convierte_tipos_sin_tocar_el_original():
     assert X.cabeza.tolist() == [1, 0]
     assert all(isinstance(X[c].dtype, pd.CategoricalDtype) for c in modelo.CAT)
     assert df.cabeza.dtype == bool
+
+
+def test_publicable_quita_el_ruido_del_ultimo_digito():
+    """Dos corridas que difieren solo en el último bit de un cuantil deben publicar el mismo archivo."""
+    a = {"diferencia": -0.0094105221876273, "ic95": [-0.017637613639458972, -0.00045944525410758914], "n": 3}
+    b = {"diferencia": -0.0094105221876273, "ic95": [-0.017637613639458975, -0.00045944525410759185], "n": 3}
+    assert a != b
+    assert modelo.publicable(a) == modelo.publicable(b) == {"diferencia": -0.009411, "ic95": [-0.017638, -0.000459], "n": 3}
+    rng = np.random.default_rng(5)
+    y, g = rng.integers(0, 2, 400), np.repeat(np.arange(40), 10)
+    p = np.clip(0.5 + 0.2 * (y - 0.5) + rng.normal(0, 0.05, 400), 0.01, 0.99)
+    r = modelo.publicable(modelo.diferencia_bootstrap(y, p, np.full(400, 0.5), g, reps=300))
+    assert r["ic95"][0] < r["diferencia"] < r["ic95"][1]

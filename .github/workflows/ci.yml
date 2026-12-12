@@ -17,4 +17,4 @@ jobs:
       - name: Reconstruir tiros y modelo
         run: uv run python -m src.tiros && uv run python -m src.modelo > /dev/null
       - name: Los resultados publicados deben reproducirse
-        run: git diff --exit-code --stat publicado/
+        run: git diff --exit-code publicado/   # sin --stat: si falla, el registro muestra qué cifra cambió

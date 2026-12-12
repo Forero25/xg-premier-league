@@ -23,17 +23,17 @@
  },
  "comparaciones": {
   "gradient_boosting_menos_logistica": {
-   "diferencia": -0.0094105221876273,
+   "diferencia": -0.009411,
    "ic95": [
-    -0.017637613639458972,
-    -0.00045944525410758914
+    -0.017638,
+    -0.000459
    ]
   },
   "gradient_boosting_menos_statsbomb": {
-   "diferencia": 0.010905254594998923,
+   "diferencia": 0.010905,
    "ic95": [
-    0.004620143236190198,
-    0.01716890579613051
+    0.00462,
+    0.017169
    ]
   }
  },

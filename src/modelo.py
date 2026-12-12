@@ -52,6 +52,16 @@ def metricas(y, p) -> dict:
     return {"log_loss": log_loss(y, p, labels=[0, 1]), "brier": brier_score_loss(y, p), "auc": roc_auc_score(y, p)}
 
 
+def publicable(x, decimales: int = 6):
+    """Redondea los números de un resultado antes de publicarlo. Sin esto, el último dígito de una media o un
+    cuantil cambia entre máquinas y la CI, que exige que publicado/ se reproduzca exacto, falla con el mismo resultado."""
+    if isinstance(x, dict):
+        return {k: publicable(v, decimales) for k, v in x.items()}
+    if isinstance(x, list):
+        return [publicable(v, decimales) for v in x]
+    return round(float(x), decimales) if isinstance(x, float) else x
+
+
 def diferencia_bootstrap(y, pa, pb, grupos, reps: int = 2000) -> dict:
     """Diferencia de log loss (a menos b) con remuestreo por partido."""
     rng = np.random.default_rng(SEMILLA)
@@ -115,7 +125,7 @@ def main() -> None:
     red = lambda t: json.loads(t.round(2).to_json(orient="records", force_ascii=False))
     SALIDA.mkdir(exist_ok=True)
     escribir = lambda n, d: (SALIDA / n).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    escribir("metricas.json", {"prueba": prueba, "comparaciones": comparaciones,
+    escribir("metricas.json", {"prueba": prueba, "comparaciones": publicable(comparaciones),
                                "fuera_de_muestra_temporada": {"gradient_boosting": {k: round(float(v), 4) for k, v in metricas(y, oof).items()},
                                                               "statsbomb": {k: round(float(v), 4) for k, v in metricas(y, df.xg_statsbomb).items()}}})
     escribir("calibracion.json", {"gradient_boosting": calibracion(y[te], pred["gradient_boosting"]), "statsbomb": calibracion(y[te], pred["statsbomb"])})
