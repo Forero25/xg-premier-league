@@ -6,6 +6,24 @@ Un modelo de goles esperados (xG) construido con una sola temporada de datos abi
 
 **Respuesta corta.** Le gana a una regresión logística de distancia y ángulo, y pierde contra el modelo de StatsBomb. Las cifras exactas están en `publicado/metricas.json`.
 
+## Resultado
+
+Cifras de `publicado/metricas.json` y `publicado/analisis.json`. Conjunto de prueba: jornadas 29 a 38, 2.647 tiros y 263 goles (menos log loss y Brier es mejor; más AUC es mejor).
+
+| Modelo | Log loss | Brier | AUC |
+|---|---|---|---|
+| Tasa base (sin variables) | 0,3241 | 0,0896 | 0,5000 |
+| Logística: distancia y ángulo | 0,2879 | 0,0827 | 0,7535 |
+| Este modelo (gradient boosting) | 0,2785 | 0,0786 | 0,7671 |
+| StatsBomb | 0,2676 | 0,0759 | 0,7924 |
+
+- **Le gana a la logística:** la diferencia de log loss es −0,0094 (IC del 95 % por remuestreo de partidos: −0,0176 a −0,0005), y el intervalo no toca el cero.
+- **Pierde contra StatsBomb:** su log loss es 0,0109 mayor (IC del 95 %: 0,0046 a 0,0172).
+- **Qué pesa:** barajar la geometría del tiro sube el log loss en 0,108; la posición de rivales y arquero, en 0,023; cuerpo y técnica, en 0,008; el contexto de la jugada casi nada (0,001, y el rango de las repeticiones llega a valores negativos).
+- **Suerte o definición:** ninguno de los 20 equipos queda fuera del rango del 90 % de goles simulados, y solo 6 de 115 jugadores con al menos 30 tiros; por azar se esperaría cerca de uno de cada diez. El Arsenal hizo 61 goles con 68,6 de xG (−7,6), dentro de su rango (57 a 81).
+
+Artículo: [ES](https://nicolasforero.pages.dev/escritos/xg-premier-league/) · [EN](https://nicolasforero.pages.dev/en/writing/xg-premier-league/).
+
 ## Diseño, fijado antes de mirar el conjunto de prueba
 
 - Solo tiros que no son penales.
