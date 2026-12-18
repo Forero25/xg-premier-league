@@ -14,4 +14,6 @@ Condiciones que este proyecto respeta:
 - **Sin explotación comercial** de los datos ni del análisis derivado.
 - **Crédito a StatsBomb** como fuente en todo lo que se publique.
 
+La descarga revisa cada archivo antes de guardarlo (JSON válido, lista no vacía, `match_id` y `match_date` en los partidos, `type` en los eventos), lo escribe en un temporal que luego renombra y reintenta ante cortes de red. Un archivo truncado que quede en `data/raw` se vuelve a bajar.
+
 Lo que sí se versiona, en `publicado/`, son resultados agregados del análisis: métricas, calibración y totales por equipo y jugador.

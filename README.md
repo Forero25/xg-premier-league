@@ -53,8 +53,8 @@ Requiere Python 3.13 y [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync --frozen
-uv run pytest -q                 # geometría y extracción de variables
-uv run python -m src.descargar   # 380 partidos, 1,1 GB, desde el repositorio de StatsBomb
+uv run pytest -q                 # geometría, extracción de variables y descarga (sin red)
+uv run python -m src.descargar   # 380 partidos, 1,1 GB, desde el repositorio de StatsBomb; valida cada JSON y reintenta
 uv run python -m src.tiros       # data/derived/tiros.parquet
 uv run python -m src.modelo      # publicado/*.json
 ```
