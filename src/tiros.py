@@ -62,11 +62,11 @@ def variables(ev: dict) -> dict:
 
 
 def tabla(limite: int | None = None) -> pd.DataFrame:
-    partidos = sorted(json.loads((RAW / "matches.json").read_text()), key=lambda p: (p["match_date"], p["match_id"]))[:limite]
+    partidos = sorted(json.loads((RAW / "matches.json").read_bytes()), key=lambda p: (p["match_date"], p["match_id"]))[:limite]
     filas = []
     for p in partidos:
         local, visita = p["home_team"]["home_team_name"], p["away_team"]["away_team_name"]
-        for ev in json.loads((RAW / "events" / f"{p['match_id']}.json").read_text()):
+        for ev in json.loads((RAW / "events" / f"{p['match_id']}.json").read_bytes()):
             if ev["type"]["name"] != "Shot" or ev.get("period", 1) > 4:  # sin tandas de penales
                 continue
             equipo = ev["team"]["name"]

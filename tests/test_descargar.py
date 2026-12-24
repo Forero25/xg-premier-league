@@ -70,13 +70,13 @@ def test_archivo_truncado_en_disco_se_vuelve_a_bajar(tmp_path):
     pedir = servidor({url_eventos(1): json.dumps(EVENTOS).encode()})
     descargar.bajar(url_eventos(1), truncado, pedir)
     assert pedir.llamadas == [url_eventos(1)]
-    assert json.loads(truncado.read_text()) == EVENTOS
+    assert json.loads(truncado.read_bytes()) == EVENTOS
 
 
 def test_archivo_valido_en_disco_no_se_vuelve_a_bajar(tmp_path):
     destino = tmp_path / "events" / "1.json"
     destino.parent.mkdir()
-    destino.write_text(json.dumps(EVENTOS))
+    destino.write_text(json.dumps(EVENTOS), encoding="utf-8")
     pedir = servidor({})
     descargar.bajar(url_eventos(1), destino, pedir)
     assert pedir.llamadas == []

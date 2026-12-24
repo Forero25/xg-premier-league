@@ -83,7 +83,7 @@ def bajar(url: str, destino: pathlib.Path, pedir=pedir) -> None:
 def main(limite: int | None = None, raw: pathlib.Path = RAW, pedir=pedir) -> int:
     partidos_json = raw / "matches.json"
     bajar(f"{BASE}/matches/{COMPETICION}/{TEMPORADA}.json", partidos_json, pedir)
-    partidos = sorted(json.loads(partidos_json.read_text()), key=lambda p: (p["match_date"], p["match_id"]))[:limite]
+    partidos = sorted(json.loads(partidos_json.read_bytes()), key=lambda p: (p["match_date"], p["match_id"]))[:limite]
     with cf.ThreadPoolExecutor(8) as ex:
         list(ex.map(lambda p: bajar(f"{BASE}/events/{p['match_id']}.json",
                                     raw / "events" / f"{p['match_id']}.json", pedir), partidos))
